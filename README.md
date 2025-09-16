@@ -1,5 +1,7 @@
 # AI Research RAG Assistant
 
+![Demonstration](https://github.com/Pathya-Taya/AI-research-RAG-assistant/issues/1)
+
 ## Project Overview
 
 The **AI Research RAG Assistant** is a comprehensive, end-to-end AI chatbot designed to provide detailed and accurate answers on AI and Machine Learning research topics. It leverages a custom knowledge base, advanced LLM orchestration, and dynamic tool integration to deliver context-aware responses via a user-friendly web interface.
